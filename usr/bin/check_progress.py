@@ -94,7 +94,7 @@ def check_qwiklabs_archive():
 def check_alina_shell():
     try:
         pw = pwd.getpwnam("alina")
-        return pw.pw_shell == "/usr/bin/bash"
+        return pw.pw_shell == "/bin/bash"
     except: return False
 
 def check_yum_repos():
